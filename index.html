@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.jpeg" alt="Logo" class="logo-img">
+            <h1 data-en="Loving Homes" data-ar="لوفينغ هومز">Loving Homes</h1>
+        </div>
+        <nav>
+            <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="about.html" data-en="About" data-ar="من نحن">About</a>
+            <a href="services.html" data-en="Services" data-ar="خدماتنا">Services</a>
+            <a href="packages.html" data-en="Packages" data-ar="الباقات">Packages</a>
+            <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+        </nav>
+
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="changeLanguage('en')">EN</button>
+            <button class="lang-btn" onclick="changeLanguage('ar')">AR</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h2 data-en="The Ultimate Vacation for Your Best Friend" data-ar="العطلة المثالية لصديقك المفضل">
+                The Ultimate Vacation for Your Best Friend
+            </h2>
+            <p data-en="At Loving Homes, we don't just board dogs; we provide a home away from home. Every guest is treated with the highest level of care, personalized attention, and a whole lot of love. From spacious suites to gourmet treats, we've thought of everything."
+                data-ar="في لوفينغ هومز، نحن لا نقوم فقط بإيواء الكلاب؛ نحن نوفر منزلاً ثانياً لهم. يتم التعامل مع كل ضيف بأعلى مستوى من الرعاية والاهتمام الشخصي والكثير من الحب. من الأجنحة الفسيحة إلى الوجبات الفاخرة، لقد فكرنا في كل شيء.">
+                At Loving Homes, we don't just board dogs; we provide a home away from home. Every guest is treated with
+                the highest level of care, personalized attention, and a whole lot of love.
+            </p>
+            <div style="margin-top: 20px;">
+                <a href="packages.html" class="btn" data-en="Explore Packages" data-ar="استكشف الباقات">Explore
+                    Packages</a>
+                <a href="about.html" class="btn" style="background: white; margin-left:15px;" data-en="Learn More"
+                    data-ar="تعرف علينا">Learn More</a>
+            </div>
+        </div>
+
+        <section
+            style="background: white; border-radius: 30px; margin-top: -50px; z-index: 10; position: relative; padding: 60px 10%;">
+            <h2 class="section-title" data-en="A Premium Experience" data-ar="تجربة فاخرة">A Premium Experience</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 50px auto;"
+                data-en="We believe that a dog hotel should be more than just a place to sleep. It should be an adventure. Our facility is designed to meet the physical and emotional needs of your beloved pet, ensuring they return home happy, healthy, and tired from all the fun!"
+                data-ar="نحن نؤمن بأن فندق الكلاب يجب أن يكون أكثر من مجرد مكان للنوم. يجب أن يكون مغامرة. تم تصميم مرافقنا لتلبية الاحتياجات البدنية والعاطفية لحيوانك الأليف المحبوب، مما يضمن عودتهم إلى المنزل سعداء وأصحاء ومتعبين من كل المرح!">
+                We believe that a dog hotel should be more than just a place to sleep. It should be an adventure.
+            </p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                <div class="feature-card"
+                    style="padding: 30px; background: var(--accent-color); border-radius: 20px; transition: var(--transition);">
+                    <h3 style="color: var(--primary-color);" data-en="Luxury Suites" data-ar="أجنحة فاخرة">Luxury Suites
+                    </h3>
+                    <p data-en="Individual climate-controlled rooms with comfortable bedding and music for relaxation."
+                        data-ar="غرف فردية مكيفة مع أسرّة مريحة وموسيقى للاسترخاء.">Individual climate-controlled rooms
+                        with comfortable bedding.</p>
+                </div>
+                <div class="feature-card"
+                    style="padding: 30px; background: var(--accent-color); border-radius: 20px; transition: var(--transition);">
+                    <h3 style="color: var(--primary-color);" data-en="Interactive Play" data-ar="لعب تفاعلي">Interactive
+                        Play</h3>
+                    <p data-en="Group play sessions tailored to your dog's temperament and energy level."
+                        data-ar="جلسات لعب جماعية مصممة خصيصاً لمزاج كلبك ومستوى طاقته.">Group play sessions tailored to
+                        your dog's temperament.</p>
+                </div>
+                <div class="feature-card"
+                    style="padding: 30px; background: var(--accent-color); border-radius: 20px; transition: var(--transition);">
+                    <h3 style="color: var(--primary-color);" data-en="Health & Safety" data-ar="الصحة والسلامة">Health &
+                        Safety</h3>
+                    <p data-en="Strict hygiene protocols and a partnership with local top-tier veterinary clinics."
+                        data-ar="بروتوكولات نظافة صارمة وشراكة مع أفضل العيادات البيطرية المحلية.">Strict hygiene
+                        protocols and professional vet care.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

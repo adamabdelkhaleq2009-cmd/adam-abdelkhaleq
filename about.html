@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.jpeg" alt="Logo" class="logo-img">
+            <h1 data-en="Loving Homes" data-ar="لوفينغ هومز">Loving Homes</h1>
+        </div>
+        <nav>
+            <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="about.html" data-en="About" data-ar="من نحن">About</a>
+            <a href="services.html" data-en="Services" data-ar="خدماتنا">Services</a>
+            <a href="packages.html" data-en="Packages" data-ar="الباقات">Packages</a>
+            <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+        </nav>
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="changeLanguage('en')">EN</button>
+            <button class="lang-btn" onclick="changeLanguage('ar')">AR</button>
+        </div>
+    </header>
+
+    <section>
+        <h2 class="section-title" data-en="Our Story" data-ar="قصتنا">Our Story</h2>
+
+        <div class="services-banner">
+            <img src="images/dog5.jpeg" alt="Our Story" class="services-image">
+        </div>
+
+        <div style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <p data-en="Loving Homes was founded with one simple mission: to provide dogs with a vacation of their own while their owners are away. We believe every dog deserves a safe, clean, and happy environment."
+                    data-ar="تأسس لوفينغ هومز بمهمة واحدة بسيطة: توفير عطلة خاصة للكلاب أثناء غياب أصحابها. نحن نؤمن بأن كل كلب يستحق بيئة آمنة ونظيفة وسعيدة.">
+                    Loving Homes was founded with one simple mission: to provide dogs with a vacation of their own while
+                    their owners are away.
+                </p>
+                <br>
+                <p data-en="Our team consists of passionate dog lovers and certified professionals who treat every guest like family."
+                    data-ar="يتكون فريقنا من عشاق الكلاب الشغوفين والمحترفين المعتمدين الذين يعاملون كل ضيف كأنه فرد من العائلة.">
+                    Our team consists of passionate dog lovers and certified professionals who treat every guest like
+                    family.
+                </p>
+            </div>
+            <div
+                style="flex: 1; min-width: 300px; background: var(--accent-color); padding: 30px; border-radius: 20px; border-left: 5px solid var(--secondary-color);">
+                <h3 style="color: var(--primary-color); margin-bottom: 15px;" data-en="Our Values" data-ar="قيمنا">Our
+                    Values</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px;" data-en="✅ Safety First" data-ar="✅ السلامة أولاً">✅ Safety First
+                    </li>
+                    <li style="margin-bottom: 10px;" data-en="✅ Unconditional Love" data-ar="✅ حب غير مشروط">✅
+                        Unconditional Love</li>
+                    <li style="margin-bottom: 10px;" data-en="✅ Professional Integrity" data-ar="✅ النزاهة المهنية">✅
+                        Professional Integrity</li>
+                    <li data-en="✅ Open Communication" data-ar="✅ التواصل المفتوح">✅ Open Communication</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

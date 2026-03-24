@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.jpeg" alt="Logo" class="logo-img">
+            <h1 data-en="Loving Homes" data-ar="لوفينغ هومز">Loving Homes</h1>
+        </div>
+        <nav>
+            <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="about.html" data-en="About" data-ar="من نحن">About</a>
+            <a href="services.html" data-en="Services" data-ar="خدماتنا">Services</a>
+            <a href="packages.html" data-en="Packages" data-ar="الباقات">Packages</a>
+            <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+        </nav>
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="changeLanguage('en')">EN</button>
+            <button class="lang-btn" onclick="changeLanguage('ar')">AR</button>
+        </div>
+    </header>
+
+    <section>
+        <h2 class="section-title" data-en="What We Offer" data-ar="ماذا نقدم">What We Offer</h2>
+
+        <div class="services-banner">
+            <img src="images/dog4.jpeg" alt="Our Services" class="services-image">
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+
+            <div
+                style="background: white; padding: 30px; border-radius: 20px; box-shadow: var(--shadow); text-align: center;">
+                <span style="font-size: 3rem;">✂️</span>
+                <h3 style="color: var(--primary-color); margin: 15px 0;" data-en="Dog Grooming" data-ar="تجميل الكلاب">
+                    Dog Grooming</h3>
+                <p data-en="Full spa treatment including baths, hair clipping, and nail trimming."
+                    data-ar="علاج سبا كامل يشمل الاستحمام، قص الشعر، وتقليم الأظافر.">
+                    Full spa treatment including baths, hair clipping, and nail trimming.
+                </p>
+            </div>
+
+            <div
+                style="background: white; padding: 30px; border-radius: 20px; box-shadow: var(--shadow); text-align: center;">
+                <span style="font-size: 3rem;">🌲</span>
+                <h3 style="color: var(--primary-color); margin: 15px 0;" data-en="Forest Walks" data-ar="نزهات الغابة">
+                    Forest Walks</h3>
+                <p data-en="Enriching nature walks in secure forest trails, providing mental stimulation."
+                    data-ar="نزهات طبيعية مثرية في مسارات الغابات الآمنة، مما يوفر التحفيز العقلي.">
+                    Enriching nature walks in secure forest trails, providing mental stimulation.
+                </p>
+            </div>
+
+            <div
+                style="background: white; padding: 30px; border-radius: 20px; box-shadow: var(--shadow); text-align: center;">
+                <span style="font-size: 3rem;">🏥</span>
+                <h3 style="color: var(--primary-color); margin: 15px 0;" data-en="24/7 Vet Care"
+                    data-ar="رعاية بيطرية 24/7">24/7 Vet Care</h3>
+                <p data-en="On-call veterinary services to ensure the health of your pet at all times."
+                    data-ar="خدمات بيطرية تحت الطلب لضمان صحة حيوانك الأليف في جميع الأوقات.">
+                    On-call veterinary services to ensure the health of your pet at all times.
+                </p>
+            </div>
+
+            <div
+                style="background: white; padding: 30px; border-radius: 20px; box-shadow: var(--shadow); text-align: center;">
+                <span style="font-size: 3rem;">🎾</span>
+                <h3 style="color: var(--primary-color); margin: 15px 0;" data-en="Indoor Play Area"
+                    data-ar="منطقة لعب داخلية">Indoor Play Area</h3>
+                <p data-en="Large climate-controlled indoor space for safe play regardless of weather."
+                    data-ar="مساحة داخلية واسعة ومكيفة للعب الآمن بغض النظر عن حالة الطقس.">
+                    Large climate-controlled indoor space for safe play regardless of weather.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

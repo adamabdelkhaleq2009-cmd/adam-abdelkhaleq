@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages - Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.jpeg" alt="Logo" class="logo-img">
+            <h1 data-en="Loving Homes" data-ar="لوفينغ هومز">Loving Homes</h1>
+        </div>
+        <nav>
+            <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="about.html" data-en="About" data-ar="من نحن">About</a>
+            <a href="services.html" data-en="Services" data-ar="خدماتنا">Services</a>
+            <a href="packages.html" data-en="Packages" data-ar="الباقات">Packages</a>
+            <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+        </nav>
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="changeLanguage('en')">EN</button>
+            <button class="lang-btn" onclick="changeLanguage('ar')">AR</button>
+        </div>
+    </header>
+
+    <section>
+        <h2 class="section-title" data-en="Tailored Luxury Packages" data-ar="باقات فاخرة مصممة">Tailored Luxury
+            Packages</h2>
+        <p style="text-align: center; margin-bottom: 50px;"
+            data-en="We offer a variety of stay options to suit every personality and need. Choose the best experience for your furry family member."
+            data-ar="نحن نقدم مجموعة متنوعة من خيارات الإقامة لتناسب كل شخصية واحتياج. اختر أفضل تجربة لفرد عائلتك الفروي.">
+            We offer a variety of stay options to suit every personality and need.
+        </p>
+
+        <div class="packages-container">
+            <!-- Day Package -->
+            <div class="package-card">
+                <div class="package-image" style="background-image: url('images/dog1.jpeg');"></div>
+                <div class="package-content">
+                    <h3 data-en="The Active Day Care" data-ar="باقة الرعاية النهارية النشطة">The Active Day Care</h3>
+                    <p data-en="Designed for high-energy dogs who crave social interaction and physical stimulation. Our expert staff ensures your dog is engaged and happy throughout the day, providing multiple exercise sessions and supervised group play."
+                        data-ar="مصممة للكلاب ذات الطاقة العالية التي تتوق للتفاعل الاجتماعي والتحفيز البدني. يضمن طاقمنا الخبير أن يكون كلبك متفاعلاً وسعيداً طوال اليوم، مع توفير جلسات تمرين متعددة ولعب جماعي تحت الإشراف.">
+                        Designed for high-energy dogs who crave social interaction and physical stimulation.
+                    </p>
+                    <ul>
+                        <li data-en="3 Guided nature walks on private trails" data-ar="3 نزهات طبيعية بصحبة مرشدين">3
+                            Guided nature walks</li>
+                        <li data-en="Full day access to interactive play zones"
+                            data-ar="دخول كامل اليوم لمناطق اللعب التفاعلية">Full day access to play zones</li>
+                        <li data-en="Sensory sand pits and water play" data-ar="حفر رمل حسية وألعاب مائية">Sensory sand
+                            pits</li>
+                        <li data-en="Mid-day organic snack and hydration check"
+                            data-ar="وجبة خفيفة عضوية وفحص رطوبة منتصف اليوم">Organic snacks</li>
+                    </ul>
+                    <a href="contact.html" class="btn" data-en="Reserve This Spot" data-ar="احجز هذا المكان">Reserve
+                        This Spot</a>
+                </div>
+            </div>
+
+            <!-- Classic Package -->
+            <div class="package-card">
+                <div class="package-image" style="background-image: url('images/dog2.jpeg');"></div>
+                <div class="package-content">
+                    <h3 data-en="Classic Comfort Stay" data-ar="باقة الراحة الكلاسيكية">Classic Comfort Stay</h3>
+                    <p data-en="Our most popular overnight option. We provide a balance of excitement and relaxation, making sure your pet feels safe and pampered in our climate-controlled suites. Includes personalized check-ins and bedtime stories."
+                        data-ar="خيار المبيت الأكثر شعبية لدينا. نحن نوفر توازناً بين الإثارة والاسترخاء، مع التأكد من أن حيوانك الأليف يشعر بالأمان والدلال في أجنحتنا المكيفة. تشمل جلسات اطمئنان شخصية وقصص ما قبل النوم.">
+                        Our most popular overnight option. A balance of excitement and relaxation.
+                    </p>
+                    <ul>
+                        <li data-en="4 Scenic walks per full day stay" data-ar="4 نزهات مناظر طبيعية لكل يوم إقامة">4
+                            Scenic walks per day</li>
+                        <li data-en="Cozy suite with orthopedic bedding" data-ar="جناح مريح مع أسرّة طبية">Cozy suite
+                        </li>
+                        <li data-en="Individual play sessions with staff" data-ar="جلسات لعب فردية مع الموظفين">
+                            Individual play sessions</li>
+                        <li data-en="Daily relaxation music and aromatherapy" data-ar="موسيقى استرخاء يومية وعلاج عطري">
+                            Relaxation music</li>
+                    </ul>
+                    <a href="contact.html" class="btn" data-en="Book Classic Suite" data-ar="احجز الجناح الكلاسيكي">Book
+                        Classic Suite</a>
+                </div>
+            </div>
+
+            <!-- Premium Package -->
+            <div class="package-card">
+                <div class="package-image" style="background-image: url('images/dog3.jpeg');"></div>
+                <div class="package-content">
+                    <h3 data-en="Ultra-Premium Royale" data-ar="باقة ملكية فائقة الجودة">Ultra-Premium Royale</h3>
+                    <p data-en="The gold standard of pet care. Your dog will enjoy a private garden, gourmet menu options, and a complete spa package. This is not just a stay; it's a five-star rejuvenation experience for your luxury-loving pet."
+                        data-ar="المعيار الذهبي لرعاية الحيوانات الأليفة. سيستمتع كلبك بحديقة خاصة، خيارات قائمة طعام فاخرة، وباقة سبا كاملة. هذه ليست مجرد إقامة؛ إنها تجربة تجديد شباب خمس نجوم لحيوانك الأليف المحب للرفاهية.">
+                        The gold standard of pet care. A five-star rejuvenation experience.
+                    </p>
+                    <ul>
+                        <li data-en="Private grassy yard access 24/7" data-ar="دخول لساحة عشبية خاصة على مدار الساعة">
+                            Private yard access</li>
+                        <li data-en="Custom gourmet menu (Vet approved)"
+                            data-ar="قائمة طعام فاخرة مخصصة (معتمدة من الطبيب)">Custom gourmet menu</li>
+                        <li data-en="HD Photo/Video updates twice daily"
+                            data-ar="تحديثات فيديو/صور عالية الجودة مرتين يومياً">HD Video updates</li>
+                        <li data-en="Full spa bath, brush, and paw massage"
+                            data-ar="حمام سبا كامل، تمشيط، وتدليك للمخالب">Full spa treatment</li>
+                    </ul>
+                    <a href="contact.html" class="btn" data-en="Go Royale Today" data-ar="اذهب للملكي اليوم">Go Royale
+                        Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
